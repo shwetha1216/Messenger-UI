@@ -1,0 +1,90 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+
+body{
+  background-color: gray;
+   font-family: "Roboto", sans-serif;
+   display: flex;
+   justify-content: center;
+
+}
+
+.main-container{
+  background-color: lightgray;
+  padding: 10px;
+  /* margin: 40px; */
+  width: 400px;
+  border-radius: 7px;
+  margin: 50px;
+  
+}
+
+.search-bar{
+  /* background-color: red;
+  display: flex;
+  align-items: center;
+  border-radius:7px ;
+  padding: 5px;
+  margin-bottom: 5px; */
+
+  background-color:rgb(255, 255, 255);
+  margin: 5px;
+  display: flex;
+  align-items: center;
+  border-radius:7px ;
+  font-size: 12px;
+  padding: 5px;
+
+}
+
+input{
+  width: 97%;
+  padding: 5px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background-color: transparent;
+}
+
+.chat{
+  background-color:white;
+  margin: 5px;
+  display: flex;
+  align-items: center;
+  border-radius:7px ;
+  font-size: 12px;
+}
+
+.chat img{
+  width: 60px;
+  border-radius:7px ;
+}
+
+.message{
+  display: flex;
+  justify-content: space-between;
+  /* background-color: red; */
+  padding: 10px;
+  width: 100%;
+}
+
+.message h3{
+  padding-bottom: 3px;
+  /* background-color: red; */
+}
+
+.fav-Time{
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+
+
+
+
+
+
+
